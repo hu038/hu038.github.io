@@ -22,7 +22,7 @@ about:
       href: https://scholar.google.com/citations?user=V3AWYcYAAAAJ&hl=en&inst=10632655382350434033
     - icon: fingerprint
       text: ORCID
-      href: https://orcid.org/my-orcid?orcid=0000-0002-6953-4815
+      href: https://orcid.org/0000-0002-6953-4815
     - icon: linkedin
       text: Linkedin
       href: https://www.linkedin.com/in/shuwen-hu-b3a37914b/
@@ -36,15 +36,16 @@ I am passion about statistical modelling and machine learning.
 
 ## Key topics
 
-- Longitudinal and correlated data analysis
-- Computational Modelling
-- Mixed effects modelling
-- Machine Learning / Statistical learning
+- Statistical modelling and machine learning
+- Longitudinal data analysis and mixed-effects models
+- Time-series analysis and adaptive statistical monitoring
+- Accelerometer data analysis and animal behaviour classification
+- Livestock welfare monitoring and growth prediction
 
 ## Education
 
-- Ph.D. in Statistics, Queensland University of Technology (QUT), Australia.
-- Master of Science, Chongqing University, China, majoring in Statistics.
-- Bachelor of Science, Soochow University, China, majoring in Statistics.
+- Ph.D. in Statistics, [Queensland University of Technology (QUT)](https://www.qut.edu.au/about/faculty-of-science/school-of-mathematical-sciences), Australia.
+- Master of Science, [Chongqing University](https://sci.cqu.edu.cn/), China, majoring in Statistics.
+- Bachelor of Science, [Soochow University](https://math.suda.edu.cn/), China, majoring in Statistics.
 
 :::

@@ -1,24 +1,87 @@
 ---
-title: "📣 Main Publications"
+title: "Research"
 format:
   html:
-    page-layout: full
+    page-layout: article
     css: styles.css
+    toc: true
+    toc-title: "On this page"
+    toc-location: right
+    toc-depth: 3
+    number-sections: false
+    smooth-scroll: true
 ---
 
+## Selected Publications
 
-Check my [Google Scholar](https://scholar.google.com/citations?user=V3AWYcYAAAAJ&hl=en&inst=10632655382350434033) for the full list of publications
-
+See my [Google Scholar](https://scholar.google.com/citations?user=V3AWYcYAAAAJ&hl=en) for the full list of publications.
 
 ### ➤ Statistical Modelling and Machine Learning
 
-- 
-
+- Fu, L., Hu, S., & Li, J. (2024). Robust penalized empirical likelihood in high dimensional longitudinal data analysis. Journal of Statistical Planning and Inference, 228, 11–22. 
+- Hu, S., Wang, Y.-G., Drovandi, C., & Cao, T. (2023). Predictions of machine learning with mixed-effects in analyzing longitudinal data under model misspecification. Statistical Methods & Applications, 32, 681–711. 
+- Hu, S., Wang, Y.-G., & Fu, L. (2022). Performance of variance estimators in the analysis of longitudinal data with a large cluster size. Journal of Statistical Computation and Simulation, 92(1), 1–18. 
+- Hu, S., & Xu, J. (2022). An efficient and robust inference method based on empirical likelihood in longitudinal data analysis. Communications in Statistics—Theory and Methods, 51(4), 994–1010. 
+- Wang, N., et al. (2018). Robust Regression with Data-Dependent Regularization Parameters and Autoregressive Temporal Correlations. Environmental Modeling & Assessment, 23, 779–786. 
+- Kariyawasam, T., Koch, I., Bryant, G., & Hu, S. (2026). A multivariate index for estimating seasonal shifts from temperature curves. arXiv preprint.
 
 
 ### ➤ Applications
-
-
+- Hu, S., et al. (2027; published online December 2026). Predicting average daily liveweight gain in grazing cattle using accelerometer-derived behaviour and activity. Livestock Science, 315, 106081. 
+- Puyol, A., et al. (2026). Balance Assessments Using Smartphone Sensor Systems and a Clinician-Led Modified BESS Test in Soccer Athletes with Hip-Related Pain: An Exploratory Cross-Sectional Study. Sensors, 26(3), 1061. 
+- Hu, S., et al. (2024). Analyzing Cattle Activity Patterns with Ear Tag Accelerometer Data. Animals, 14(2), 301. 
+- Su, Z., et al. (2024). Transcriptomic insights into shared responses to Fusarium crown rot infection and drought stresses in bread wheat (Triticum aestivum L.). Theoretical and Applied Genetics, 137, 34. 
+- Hu, S., et al. (2023). Inferring circadian gene regulatory relationships from gene expression data with a hybrid framework. BMC Bioinformatics, 24, 362. 
+- Hu, S., et al. (2023). Predicting bite rate of grazing cattle from accelerometry data via semi-supervised regression. Smart Agricultural Technology, 5, 100256. 
+- Hormozi, E., et al. (2022). Energy-efficient virtual machine placement in data centres via an accelerated Genetic Algorithm with improved fitness computation. Energy, 252, 123884. 
+- Goswami, B., Hu, S., & Feng, Y. (2022). Software-Defined Networking for Real-Time Network Systems. In Handbook of Real-Time Computing, pp. 935–959. Springer. Book chapter. 
+- Hu, S., et al. (2020). Inclusion of features derived from a mixture of time window sizes improved classification accuracy of machine learning algorithms for sheep grazing behaviours. Computers and Electronics in Agriculture, 179, 105857. 
 
 
 ### ➤ Conferences
+- Puyol, A., et al. (2026). Psychological distress and hip-related pain in female and male soccer athletes: A cross-sectional study. Journal of Science and Medicine in Sport, 29, S30. Conference abstract. 
+- Dougherty, J. C. H., et al. (2024). The role of on-animal sensors in understanding feed intake, behavior, and performance of grazing livestock. Journal of Animal Science, 102(Supplement 3), 188–189. Conference abstract. 
+- Li, Y., et al. (2023). Comparing genomic prediction accuracies for commercial cows’ reproductive performance using GA2CAT and two machine-learning methods. Proceedings of the Association for the Advancement of Animal Breeding and Genetics, 25, 154–157. 
+- Jabbari, A., Masoumiyan, F., Hu, S., Tang, M., & Tian, Y.-C. (2021). A Cost-Efficient Resource Provisioning and Scheduling Approach for Deadline-Sensitive MapReduce Computations in Cloud Environment. 2021 IEEE 14th International Conference on Cloud Computing (CLOUD).
+
+## Research Grants
+
+- **RMIT Blue Sky Scheme (2027)** — **A$14,800**  
+  *Adaptive statistical monitoring for early detection of welfare risks in grazing livestock.*  
+
+
+- **RMIT Research Start-up Funding (2025–2026)** — **A$10,000**  
+  Research establishment funding, comprising A$5,000 in 2025 and A$5,000 in 2026.
+
+
+## Student Supervision
+
+### Current Students
+
+- **Alexander Puyol (PhD 2027)**  
+  *Characteristics of Femoroacetabular Impingement Syndrome in Athletes.*  
+  Co-supervised with Oren Tirosh.
+
+- **Tinula Kariyawasam (PhD 2027)**  
+  *Evolution of local climate records: local variations on global trends.*  
+  Co-supervised with Inge Koch.
+
+### Completed Students
+
+- **Zabiullah Bahrami (Honours 2026)**  
+  *Optimisation Strategies for Multimodal Harmful Content Detection and Their Impact on Model Explainability.* 
+  Co-supervised with Zhendong Huang.
+
+- **Dillon Batdorf (Honours 2025)**  
+  *Time Series Pattern Recognition: Clustering, Classification, and Visualisation—A Domain-Specific Application.*  
+  Co-supervised with Irene Hudson.
+
+### Prospective Students
+
+I welcome enquiries from prospective PhD, Master's and Honours
+students interested in statistical modelling, machine learning,
+longitudinal data analysis, and precision livestock farming.
+
+Please contact me at
+[shuwen.hu@rmit.edu.au](mailto:shuwen.hu@rmit.edu.au)
+to discuss potential research opportunities.

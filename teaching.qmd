@@ -6,4 +6,17 @@ editor:
 ---
 
 
+### RMIT University, Melbourne, Australia
 
+- **Machine Learning (MATH2319)** — Semester 1, 2025 and 2026
+- **Data Wrangling (MATH2349)** — Semester 2, 2026
+- **Applied Analytics for Aviation (MATH2314)** — Semester 2, 2025
+
+### Queensland University of Technology, Brisbane, Australia
+
+- **Modelling Dependent Data (MXB343)** — Semester 2, 2017–2019  
+
+### Chongqing University, Chongqing, China
+
+- **Probability Theory and Mathematical Statistics** — 2015–2016
+- **Statistics and Social Life** — 2015

@@ -5,3 +5,31 @@ editor:
     wrap: 72
 ---
 
+## Service and Engagement
+
+### Professional Service
+
+- **Secretary, Statistical Society of Australia, Victoria and Tasmania Branch (2025-2026)**  
+  Support branch governance, coordinate activities and communications, and contribute to member engagement and professional networking.
+
+- **Youth Editorial Board Member, Applied Mathematics and Statistics (2025-2026)**  
+  Contribute to the journal’s academic community and editorial activities.
+
+### University Service
+
+- **Early-Career Staff Representative, School of Science Academic Workload Committee, RMIT University (2026)**  
+  Represent academic and research staff at Levels A and B in workload discussions.
+
+- **HDR Milestone Review Panel Member (2025-2026)**  
+  Serve on independent panels, providing constructive feedback on research progress and quality.
+
+### Events and Outreach
+
+- **Joint SSA and R-Ladies Event — Organiser (2026)**  
+  Strengthened connections across the statistical and data science communities.
+
+- **International Women’s Mathematics Day — Co-organiser (2025-2026)**  
+  Helped organise activities celebrating women in mathematical sciences and promoting inclusion.
+
+- **Belz Event and ECSS Showcase — Event Support (2026)**  
+  Supported statistical community events at the University of Melbourne.

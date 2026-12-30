@@ -5,6 +5,32 @@ editor:
     wrap: 72
 ---
 
-Many of the links below will take you to content on GitHub
-([my github](https://github.com/hu038)).
+### 2026
+- **The 4th Joint Conference on Statistics and Data Science (JCSDS) Conference**
+  Guiyang, China | 11-13 July 2026  
+  *[Presentation title]*
 
+### 2025
+
+- **Australian Statistical Conference (ASC)**  
+  Perth, Australia | 1–5 December 2025  
+  *Quantifying the Relationship Between Cattle Behaviour and Daily Activity Using Triaxial Accelerometer Data.*
+
+- **Biometrics in the Bush Capital (BIBC)** — **Invited Speaker**  
+  Canberra, Australia | 24–28 November 2025  
+  Session: Methods and Practice in Agricultural Analytics  
+  *Prediction of Daily Weight Gain with Cattle Behaviour and Daily Activity Using Triaxial Accelerometer Data.*
+
+### 2024
+- **Sao Paulo School of Advanced Science on Precision Livestock Farming**
+
+
+### 2023
+- **European Federation of Animal Science (EAAP) Annual Meeting** — **Poster Presentation**  
+  Lyon, France | 26 August–1 September 2023  
+  *[Poster title]*
+
+### 2019
+- **20th INFORMS Applied Probability Society Conference**  
+  Brisbane, Australia | 3–5 July 2019  
+  *[Presentation title]*
