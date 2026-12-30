@@ -4,17 +4,17 @@ project:
   
 website:
   page-navigation: true
-  title: "Yujun Lian"
-  site-url: https://lianyujun.github.io
+  title: "Shuwen Hu"
+  site-url: https://hu038.github.io
   favicon: images/site-logo.png
-  repo-url: https://github.com/lianyujun/lianyujun.github.io
+  repo-url: https://github.com/hu038/hu038.github.io
   repo-actions: [edit, issue]
   
   page-footer:
-    left: |
-      [lianxh.cn](https://www.lianxh.cn)<br>
-    right: |
-      Made with [Quarto](https://quarto.org/)<br>
+    left: "&copy; Copyright 2026, Shuwen Hu"
+    right: 
+      - icon: github
+        href: https://github.com/hu038/hu038.github.io
     
   navbar: 
     background: "#A9CCE3"
@@ -22,14 +22,14 @@ website:
     right: 
       - text: "Home"
         href: index.qmd
-      - text: "Publications"
-        href: publications.qmd
-      - text: "Books"
-        href: books.qmd
-      - text: "Blogs"
-        href: blog.qmd
-      - text: "Codes"
-        href: codes.qmd
+      - text: "Research"
+        href: research.qmd
+      - text: "Teaching"
+        href: teaching.qmd
+      - text: "Service"
+        href: service.qmd
+      - text: "Talks"
+        href: talk.qmd
       - text: "中文"
         href: Chinese.qmd
       - text: "CV"

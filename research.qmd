@@ -1,0 +1,26 @@
+---
+title: "📣 Main Publications"
+format:
+  html:
+    page-layout: full
+    css: styles.css
+---
+
+
+Check my [Google Scholar](https://scholar.google.com/citations?user=V3AWYcYAAAAJ&hl=en&inst=10632655382350434033) for the full list of publications
+
+
+### ➤ Statistical Modelling and Machine Learning
+
+- Privacy-Preserving Collaborative Analytics on Medical Time Series Data
+Xiaoning Liu, Yifeng Zheng, Xun Yi, and Surya Nepal.
+IEEE Transactions on Dependable and Secure Computing (TDSC), accepted, 2020.
+
+
+
+### ➤ Applications
+
+
+
+
+### ➤ Conferences
