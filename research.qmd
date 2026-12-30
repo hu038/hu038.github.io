@@ -12,9 +12,7 @@ Check my [Google Scholar](https://scholar.google.com/citations?user=V3AWYcYAAAAJ
 
 ### ➤ Statistical Modelling and Machine Learning
 
-- Privacy-Preserving Collaborative Analytics on Medical Time Series Data
-Xiaoning Liu, Yifeng Zheng, Xun Yi, and Surya Nepal.
-IEEE Transactions on Dependable and Secure Computing (TDSC), accepted, 2020.
+- 
 
 
 
