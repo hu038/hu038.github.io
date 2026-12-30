@@ -1,9 +1,9 @@
 ---
-title: "Shuwen Hu"
+title: "[Shuwen Hu](https://www.rmit.edu.au/profiles/h/shuwen-hu)"
 subtitle: |
   Lecturer in Statistics \
   [School of Science](https://www.rmit.edu.au/about/schools-colleges/science) \
-  [RMIT University](https://www.rmit.edu.au/profiles/h/shuwen-hu) \
+   RMIT University \
 image: images/Shuwen.jpg
 about:
   id: hero-heading
